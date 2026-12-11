@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="panel text-center">
+  <div id="message" class="alert d-none" role="alert"></div>
+
+  <div id="quote-area" class="quote-area">
+    <p class="text-muted mb-0">Press the button to get a random quote.</p>
+  </div>
+
+  <button id="new-quote" type="button" class="btn btn-primary btn-lg mt-3">
+    New quote
+  </button>
+</div>
+
+<div class="panel mt-4">
+  <h2 class="h5">History <small class="text-muted">(last 10)</small></h2>
+  <ul id="history" class="list-group list-group-flush">
+    <li class="list-group-item text-muted">Loading...</li>
+  </ul>
+</div>
+{% endblock %}
+
+{% block javascript %}
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+{% endblock %}
