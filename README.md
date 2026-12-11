@@ -52,7 +52,7 @@ python -m unittest discover tests
 | GET | `/history` | Last 10 saved quotes as JSON |
 
 ## Screenshot
-![Screenshot](SCREENSHOT_NAME.jpg)
+![Screenshot](Screenshot_20261211_203607.jpg)
 
 ## Project structure
 ```
